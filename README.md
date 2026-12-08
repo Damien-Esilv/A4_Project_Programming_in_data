@@ -63,3 +63,4 @@ All processing, analysis, visualization, and dashboard generation steps are impl
    pip install -r requirements.txt
    ```
 2. Select the `.venv` Python kernel and run all cells in `catau_notebook.ipynb` (if `Crimes_-_2001_to_Present_20261120.csv` is not in the project root, `download_data()` will download it automatically). The `__main__` block executes the full pipeline, generates `catau_dashboard.html`, and starts the Dash server on port `8050`.
+
